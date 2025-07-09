@@ -1,4 +1,4 @@
 - [🏠 Home](Home)
 - [👨‍💻 About](About)
-- [📘 How to Contribute](How to Contribute)
+- [📘 How to Contribute](YOU-DECIDE)
 - [📬 Contact](Contact)
